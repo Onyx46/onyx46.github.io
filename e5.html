@@ -64,13 +64,13 @@
           id="nav-links"
           aria-label="Navigation principale"
         >
+          <a href="e5.html" class="nav__link is-active" aria-current="page"
+            >E5</a
+          >
           <a href="index.html#homelab" class="nav__link">Homelab</a>
           <a href="index.html#materiel" class="nav__link">Matériel</a>
           <a href="index.html#application" class="nav__link">Application</a>
           <a href="index.html#parcours" class="nav__link">Parcours</a>
-          <a href="e5.html" class="nav__link is-active" aria-current="page"
-            >E5</a
-          >
           <a href="index.html#contact" class="nav__link">Contact</a>
         </nav>
 
@@ -288,15 +288,6 @@
               Captures du projet.
             </h2>
             <p class="section__lead">Cliquez sur une image pour l'agrandir.</p>
-            <div class="btn-row btn-row--center">
-              <a
-                class="btn btn--ghost"
-                href="assets/docs/documentation-wordpress-migration.pdf"
-                target="_blank"
-                rel="noopener"
-                >Lire la documentation complète (PDF)</a
-              >
-            </div>
           </header>
 
           <!-- 3 colonnes, celle du milieu deux fois plus large -->
@@ -379,6 +370,42 @@
               </figure>
             </div>
           </div>
+        </div>
+
+        <!-- Documentation complète : lisible dans la page, ou à ouvrir / télécharger -->
+        <div class="container">
+          <header class="section__head section__head--small" data-reveal>
+            <h2 class="section__subtitle" id="doc-title">La documentation.</h2>
+            <p class="section__lead">
+              Toutes les étapes du projet, preuves à l'appui : 12 parties et 39
+              figures.
+            </p>
+            <div class="btn-row btn-row--center">
+              <a
+                class="btn btn--primary"
+                href="assets/docs/documentation-wordpress-migration.pdf"
+                target="_blank"
+                rel="noopener"
+                >Ouvrir dans un onglet</a
+              >
+              <a
+                class="btn btn--ghost"
+                href="assets/docs/documentation-wordpress-migration.pdf"
+                download
+                >Télécharger (PDF, 4 Mo)</a
+              >
+            </div>
+          </header>
+
+          <!-- loading="lazy" : le PDF (4 Mo) ne se charge que si le visiteur
+               descend jusqu'ici. Fichier hébergé dans le dépôt, pas de service externe. -->
+          <iframe
+            class="doc-viewer"
+            src="assets/docs/documentation-wordpress-migration.pdf"
+            title="Documentation du projet WordPress et migration (PDF)"
+            loading="lazy"
+            data-pdf-viewer
+          ></iframe>
         </div>
       </section>
     </main>

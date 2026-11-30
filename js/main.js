@@ -366,6 +366,23 @@ function initImageFallbacks() {
 }
 
 /* --------------------------------------------------------------------------
+   Visionneuse de PDF (page E5)
+   Certains navigateurs (Chrome sur Android) n'affichent pas un PDF dans la page :
+   le cadre resterait vide. navigator.pdfViewerEnabled le dit ; dans ce cas,
+   on remplace le cadre par un message qui renvoie vers les boutons.
+   -------------------------------------------------------------------------- */
+function initPdfViewer() {
+  if (navigator.pdfViewerEnabled !== false) return;   // lecteur présent (ou info inconnue) : on garde le cadre
+  document.querySelectorAll("[data-pdf-viewer]").forEach((frame) => {
+    const message = document.createElement("p");
+    message.className = "doc-viewer__fallback";
+    message.textContent =
+      "Votre navigateur n'affiche pas les PDF dans la page. Utilisez « Ouvrir dans un onglet » ou « Télécharger » ci-dessus.";
+    frame.replaceWith(message);
+  });
+}
+
+/* --------------------------------------------------------------------------
    Divers
    -------------------------------------------------------------------------- */
 function initYear() {
@@ -384,6 +401,7 @@ function init() {
   initAccordion();
   initLightbox();
   initImageFallbacks();
+  initPdfViewer();
   initYear();
 }
 

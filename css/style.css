@@ -742,6 +742,25 @@ code {
 /* Captures d'écran et schémas (page E5) : image entière, sans recadrage */
 .feature__media--contain { margin: 0; background: var(--pure-white); }
 .feature__media--contain img { aspect-ratio: auto; object-fit: contain; }
+
+/* Visionneuse de PDF intégrée (page E5) : presque toute la hauteur de l'écran */
+.doc-viewer {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--pure-white);
+}
+/* Message affiché à la place quand le navigateur ne lit pas les PDF (ex. Chrome sur Android) */
+.doc-viewer__fallback {
+  padding: 28px;
+  border-radius: var(--radius-sm);
+  text-align: center;
+  color: var(--gray);
+  background: var(--card-dark);
+  box-shadow: inset 0 0 0 1px var(--line-dark);
+}
 .feature__title {
   font-size: clamp(1.8rem, 3.4vw, 2.8rem);
   font-weight: 700;
