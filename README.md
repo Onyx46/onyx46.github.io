@@ -1,6 +1,6 @@
 # Portfolio · Nicola Strohm
 
-**Site en ligne : [onyx46.github.io](https://onyx46.github.io)**
+**Site en ligne : [nicola-strohm.fr](https://nicola-strohm.fr)**
 
 Portfolio d'un étudiant en **BTS SIO option SISR** (Solutions d'Infrastructure, Systèmes et Réseaux)
 à la recherche d'une alternance en administration systèmes et réseaux.
