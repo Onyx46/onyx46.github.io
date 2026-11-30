@@ -37,13 +37,16 @@ function initNav() {
   links.forEach((link) => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", (e) => e.key === "Escape" && closeMenu());
 
-  // Surligne la section en cours de lecture
-  const sections = [...links].map((l) => document.querySelector(l.getAttribute("href")));
+  // Surligne la section en cours de lecture.
+  // Seuls les liens internes (« #homelab ») sont suivis : un lien vers une autre
+  // page (« e5.html ») n'a pas de section à observer sur la page actuelle.
+  const anchors = [...links].filter((l) => l.getAttribute("href").startsWith("#"));
+  const sections = anchors.map((l) => document.querySelector(l.getAttribute("href")));
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
-        links.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === `#${entry.target.id}`));
+        anchors.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === `#${entry.target.id}`));
       });
     },
     { rootMargin: "-45% 0px -50% 0px" }

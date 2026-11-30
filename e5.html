@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Épreuve E5 · Nicola Strohm · BTS SIO SISR</title>
+    <meta
+      name="description"
+      content="Projets réalisés par Nicola Strohm en BTS SIO option SISR pour l'épreuve E5 : site WordPress créé en local puis migré chez un hébergeur."
+    />
+    <meta name="author" content="Nicola Strohm" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Open Graph : aperçu quand le lien est partagé -->
+    <meta property="og:title" content="Nicola Strohm · Épreuve E5 BTS SIO" />
+    <meta
+      property="og:description"
+      content="Projets du BTS SIO SISR : installation, migration et recette d'un site WordPress."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nicola-strohm.fr/e5.html" />
+    <meta
+      property="og:image"
+      content="https://nicola-strohm.fr/assets/img/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://nicola-strohm.fr/e5.html" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='30' fill='%23ff3b3f'%3ENS%3C/text%3E%3C/svg%3E"
+    />
+
+    <link
+      rel="preload"
+      href="assets/fonts/inter-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Barre de progression de lecture -->
+    <div class="progress" aria-hidden="true">
+      <span class="progress__bar"></span>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <!-- Même menu que la page d'accueil : les liens renvoient vers ses sections -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo" aria-label="Retour à l'accueil"
+          >Nicola<span>.</span></a
+        >
+
+        <nav
+          class="nav__links"
+          id="nav-links"
+          aria-label="Navigation principale"
+        >
+          <a href="index.html#homelab" class="nav__link">Homelab</a>
+          <a href="index.html#materiel" class="nav__link">Matériel</a>
+          <a href="index.html#application" class="nav__link">Application</a>
+          <a href="index.html#parcours" class="nav__link">Parcours</a>
+          <a href="e5.html" class="nav__link is-active" aria-current="page"
+            >E5</a
+          >
+          <a href="index.html#contact" class="nav__link">Contact</a>
+        </nav>
+
+        <a href="assets/cv/CV_Nicola_Strohm.pdf" class="nav__cta" download
+          >CV</a
+        >
+
+        <button
+          class="nav__burger"
+          id="nav-burger"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ INTRODUCTION + LISTE DES PROJETS ============ -->
+      <section class="section section--dark" aria-labelledby="e5-title">
+        <div class="container">
+          <header class="section__head" data-reveal>
+            <p class="eyebrow">BTS SIO option SISR · Bloc 1</p>
+            <h1 class="section__title" id="e5-title">Épreuve E5.</h1>
+            <p class="section__lead">
+              Support et mise à disposition de services informatiques. Voici les
+              projets que j'ai réalisés en cours, avec leur documentation.
+            </p>
+          </header>
+
+          <!-- Projet 1 en résumé. Pour ajouter un projet : dupliquer ce bloc .lab
+               et créer sa section détaillée plus bas. -->
+          <article class="lab" data-reveal aria-labelledby="p1-title">
+            <div class="lab__text">
+              <p class="eyebrow">Projet 1</p>
+              <h2 class="section__subtitle" id="p1-title">
+                Site WordPress et migration.
+              </h2>
+              <p>
+                Le site vitrine de MDS Conseils, une entreprise fictive : créé
+                sous WordPress sur un serveur local, sauvegardé, puis migré chez
+                un hébergeur et vérifié point par point.
+              </p>
+              <div class="btn-row">
+                <a href="#wordpress" class="btn btn--primary">Voir le projet</a>
+                <a
+                  class="btn btn--ghost"
+                  href="https://mds-conseils-nicola.infinityfreeapp.com"
+                  target="_blank"
+                  rel="noopener"
+                  >Site en ligne</a
+                >
+              </div>
+            </div>
+            <ol class="lab__states" aria-label="Étapes du projet WordPress">
+              <li class="lab__state lab__state--ok">
+                <b>LOCAL</b
+                ><span>WordPress installé sur WampServer (Apache, PHP, MySQL)</span>
+              </li>
+              <li class="lab__state lab__state--work">
+                <b>SAUVEGARDE</b
+                ><span>Fichiers du site et export SQL de la base</span>
+              </li>
+              <li class="lab__state lab__state--work">
+                <b>MIGRATION</b
+                ><span>Fichiers en FTPS, base importée, adresses corrigées</span>
+              </li>
+              <li class="lab__state lab__state--ok">
+                <b>RECETTE</b><span>10 contrôles sur 10 validés</span>
+              </li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PROJET 1 : WORDPRESS ============ -->
+      <section
+        class="section section--light"
+        id="wordpress"
+        aria-labelledby="wordpress-title"
+      >
+        <div class="container">
+          <header class="section__head" data-reveal>
+            <p class="eyebrow">Projet 1 · Site WordPress et migration</p>
+            <h2 class="section__title" id="wordpress-title">MDS Conseils.</h2>
+            <p class="section__lead">
+              Le cahier des charges : un site vitrine de 4 pages, 2 articles, 3
+              médias, un menu et 2 comptes aux rôles différents. Le même site
+              doit fonctionner en local et chez l'hébergeur, avec les mêmes
+              contenus.
+            </p>
+          </header>
+        </div>
+
+        <!-- Bloc 1 : architecture -->
+        <div class="feature container">
+          <figure class="feature__media feature__media--contain" data-scale>
+            <img
+              src="assets/img/e5/wordpress/deploiement-sm.webp"
+              alt="Diagramme de déploiement UML : poste local sous WampServer, hébergement InfinityFree, et les flux FTPS, SQL et HTTPS entre les deux"
+              width="900"
+              height="754"
+              loading="lazy"
+            />
+          </figure>
+          <div class="feature__text" data-reveal>
+            <h3 class="feature__title">L'architecture.</h3>
+            <p>
+              WordPress génère chaque page à la demande : Apache reçoit la
+              requête, PHP construit la page et MySQL fournit les données. J'ai
+              représenté les deux environnements et les trois flux de la
+              migration dans un diagramme de déploiement UML.
+            </p>
+            <ul class="specs">
+              <li><span>CMS</span><b>WordPress 7.1.5, thème Astra</b></li>
+              <li><span>Serveur local</span><b>WampServer 3.4.2</b></li>
+              <li><span>Serveur web</span><b>Apache 2.4.65</b></li>
+              <li><span>Langage</span><b>PHP 8.3.28</b></li>
+              <li><span>Base de données</span><b>MySQL 8.4.7</b></li>
+              <li><span>Hébergeur</span><b>InfinityFree</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bloc 2 : migration -->
+        <div class="feature feature--reverse container">
+          <figure class="feature__media feature__media--contain" data-scale>
+            <img
+              src="assets/img/e5/wordpress/remplacement-adresses-sm.webp"
+              alt="Extension Better Search Replace : test à blanc avant de remplacer l'adresse locale par l'adresse en ligne"
+              width="900"
+              height="567"
+              loading="lazy"
+            />
+          </figure>
+          <div class="feature__text" data-reveal>
+            <h3 class="feature__title">La migration.</h3>
+            <p>
+              J'ai sauvegardé les deux parties du site : les fichiers et la base
+              de données. J'ai importé la base chez l'hébergeur, adapté
+              <code>wp-config.php</code>, puis envoyé les fichiers avec FileZilla
+              en FTPS.
+            </p>
+            <p>
+              Il restait des adresses <code>localhost</code> dans la base. J'ai
+              corrigé <code>siteurl</code> et <code>home</code>, puis les liens
+              dans les contenus, avec un test à blanc avant le vrai
+              remplacement.
+            </p>
+            <ul class="specs">
+              <li><span>Tables importées</span><b>12</b></li>
+              <li><span>Fichiers transférés</span><b>4 825, sans échec</b></li>
+              <li><span>Transfert</span><b>FTPS, port 21</b></li>
+              <li><span>Contrôles de recette</span><b>10 sur 10</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bloc 3 : incident réel -->
+        <div class="feature container">
+          <figure class="feature__media feature__media--contain" data-scale>
+            <img
+              src="assets/img/e5/wordpress/erreur-connexion.webp"
+              alt="Message WordPress « Erreur lors de la connexion à la base de données » sur le site en ligne"
+              width="980"
+              height="512"
+              loading="lazy"
+            />
+          </figure>
+          <div class="feature__text" data-reveal>
+            <h3 class="feature__title">Un incident réel.</h3>
+            <p>
+              <strong>Symptôme :</strong> après la migration, le site en ligne
+              affichait « Erreur lors de la connexion à la base de données ».
+            </p>
+            <p>
+              <strong>Cause :</strong> le <code>wp-config.php</code> présent sur
+              le serveur était encore la version locale, qui cherchait la base
+              sur <code>localhost</code>.
+            </p>
+            <p>
+              <strong>Correction :</strong> j'ai renvoyé le fichier corrigé en
+              forçant l'écrasement. Depuis, je contrôle dans l'ordre l'hôte, le
+              nom de la base, l'utilisateur et le mot de passe.
+            </p>
+          </div>
+        </div>
+
+        <!-- Compétences du bloc 1 mobilisées -->
+        <div class="container">
+          <div class="skills">
+            <div class="skills__group" data-reveal>
+              <h3>B1.1 · Patrimoine informatique</h3>
+              <p>Sauvegarde des fichiers et de la base, documentation.</p>
+            </div>
+            <div class="skills__group" data-reveal>
+              <h3>B1.3 · Présence en ligne</h3>
+              <p>Création et mise en ligne du site vitrine.</p>
+            </div>
+            <div class="skills__group" data-reveal>
+              <h3>B1.5 · Mise à disposition</h3>
+              <p>Installation, configuration, recette et résolution d'incident.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CAPTURES DU PROJET 1 ============ -->
+      <section class="section section--dark" aria-labelledby="captures-title">
+        <div class="container container--wide">
+          <header class="section__head" data-reveal>
+            <h2 class="section__subtitle" id="captures-title">
+              Captures du projet.
+            </h2>
+            <p class="section__lead">Cliquez sur une image pour l'agrandir.</p>
+            <div class="btn-row btn-row--center">
+              <a
+                class="btn btn--ghost"
+                href="assets/docs/documentation-wordpress-migration.pdf"
+                target="_blank"
+                rel="noopener"
+                >Lire la documentation complète (PDF)</a
+              >
+            </div>
+          </header>
+
+          <!-- 3 colonnes, celle du milieu deux fois plus large -->
+          <div class="shots-grid">
+            <div class="shots-grid__col">
+              <figure class="shot" data-reveal="clip">
+                <button class="shot__zoom" type="button" data-lightbox>
+                  <img
+                    src="assets/img/e5/wordpress/wampserver.webp"
+                    alt="Menu de WampServer 3.4.2 avec les versions d'Apache, PHP et MySQL"
+                    width="273"
+                    height="381"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>WampServer : Apache, PHP et MySQL en local.</figcaption>
+              </figure>
+            </div>
+
+            <div class="shots-grid__col">
+              <figure class="shot" data-reveal="clip">
+                <button class="shot__zoom" type="button" data-lightbox>
+                  <img
+                    src="assets/img/e5/wordpress/site-en-ligne-sm.webp"
+                    data-full="assets/img/e5/wordpress/site-en-ligne.webp"
+                    alt="Page d'accueil du site MDS Conseils à son adresse en ligne, en navigation privée"
+                    width="900"
+                    height="478"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>Le site en ligne, vu comme un visiteur.</figcaption>
+              </figure>
+              <figure class="shot" data-reveal="clip">
+                <button class="shot__zoom" type="button" data-lightbox>
+                  <img
+                    src="assets/img/e5/wordpress/classes-uml-sm.webp"
+                    data-full="assets/img/e5/wordpress/classes-uml.webp"
+                    alt="Diagramme de classes UML : un utilisateur rédige des publications, une publication possède des métadonnées"
+                    width="900"
+                    height="204"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Diagramme de classes : les tables mds_users, mds_posts et
+                  mds_postmeta.
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="shots-grid__col">
+              <figure class="shot" data-reveal="clip">
+                <button class="shot__zoom" type="button" data-lightbox>
+                  <img
+                    src="assets/img/e5/wordpress/tableau-de-bord-distant-sm.webp"
+                    data-full="assets/img/e5/wordpress/tableau-de-bord-distant.webp"
+                    alt="Tableau de bord WordPress sur le serveur distant : 2 articles et 5 pages retrouvés"
+                    width="900"
+                    height="454"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Administration en ligne : 5 pages et 2 articles retrouvés.
+                </figcaption>
+              </figure>
+              <figure class="shot" data-reveal="clip">
+                <button class="shot__zoom" type="button" data-lightbox>
+                  <img
+                    src="assets/img/e5/wordpress/actualites-en-ligne-sm.webp"
+                    data-full="assets/img/e5/wordpress/actualites-en-ligne.webp"
+                    alt="Page Actualités du site en ligne avec ses deux articles"
+                    width="900"
+                    height="477"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>Les permaliens fonctionnent : pas d'erreur 404.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Visionneuse d'images (lightbox) : remplie par le JS -->
+    <dialog class="lightbox" id="lightbox" aria-label="Image agrandie">
+      <button class="lightbox__close" type="button" aria-label="Fermer">
+        ×
+      </button>
+      <img class="lightbox__img" src="" alt="" />
+      <p class="lightbox__caption"></p>
+    </dialog>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year">2026</span> Nicola Strohm · Rennes</p>
+        <a href="index.html" class="footer__top">← Retour au portfolio</a>
+      </div>
+    </footer>
+  </body>
+</html>

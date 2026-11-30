@@ -2,7 +2,7 @@
    Portfolio Nicola Strohm
    Sommaire :
    1. Variables          6. Homelab (stats, schéma, cartes, défis, captures, roadmap)
-   2. Base               7. Matériel (features, galerie)
+   2. Base               7. Matériel (features, galerie) : aussi utilisés par e5.html
    3. Utilitaires        8. Application
    4. Navigation         9. Parcours
    5. Hero              10. Contact, footer
@@ -167,6 +167,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   background: var(--card-dark-2);
 }
 .tags--light li { color: var(--ink); background: var(--pure-white); box-shadow: inset 0 0 0 1px var(--line-light); }
+
+/* Rangée de boutons (page E5) : passe à la ligne si l'écran est étroit */
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-row--center { justify-content: center; margin-top: 32px; }
+
+/* Nom de fichier ou de réglage cité dans un texte (wp-config.php, siteurl…) */
+code {
+  font-family: ui-monospace, "SF Mono", Consolas, monospace;
+  font-size: 0.9em;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.06);
+}
+.section--dark code { background: rgba(255, 255, 255, 0.1); }
 
 /* 4. Navigation ----------------------------------------------------------- */
 .progress {
@@ -725,6 +739,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .feature__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .feature__media--portrait img { aspect-ratio: 4 / 5; }
+/* Captures d'écran et schémas (page E5) : image entière, sans recadrage */
+.feature__media--contain { margin: 0; background: var(--pure-white); }
+.feature__media--contain img { aspect-ratio: auto; object-fit: contain; }
 .feature__title {
   font-size: clamp(1.8rem, 3.4vw, 2.8rem);
   font-weight: 700;
@@ -890,6 +907,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   box-shadow: 0 20px 50px -30px rgba(0, 0, 0, 0.18);
 }
 .skills__group h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 18px; }
+.skills__group p { color: var(--gray-dark); }
 
 /* 10. Contact, footer ----------------------------------------------------- */
 .contact { overflow: hidden; }
